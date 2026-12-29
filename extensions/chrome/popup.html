@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KAAVAL Quick Shield</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="brand">KAAVAL <span>காவல்</span></div>
+      <span class="badge-privacy">Local Only</span>
+    </div>
+
+    <textarea
+      id="input"
+      rows="3"
+      placeholder="Paste suspicious text, link, or UPI URI (never PIN/OTP)..."
+    ></textarea>
+
+    <div class="actions">
+      <button id="checkBtn" class="btn-primary">Check Now</button>
+      <button id="clearBtn" class="btn-secondary">Clear</button>
+    </div>
+
+    <div id="result" class="result" hidden>
+      <div class="score-row">
+        <span id="scoreText" style="font-family: monospace; font-size: 16px; font-weight: 700;"></span>
+        <span id="tierBadge"></span>
+      </div>
+      <div class="meta"><strong>Action:</strong> <span id="actionText"></span></div>
+      <div class="meta"><strong>Consistency:</strong> <span id="consistencyText"></span></div>
+      <div id="chips" class="chips"></div>
+      <div id="taText" class="ta"></div>
+      <div class="actions" style="margin-top: 8px;">
+        <button id="openFullBtn" class="btn-secondary">Open Full KAAVAL Report</button>
+      </div>
+    </div>
+
+    <p class="footer-note">
+      Privacy: Runs locally in this popup. No browsing history collected. No scripts injected into all websites. Never captures PINs or OTPs.
+    </p>
+
+    <script src="analyzer.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

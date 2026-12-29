@@ -1,0 +1,17 @@
+text,label,category
+"Your bank account will be blocked today. Enter your UPI PIN immediately to receive your refund.",scam,refund_deception
+"Dear customer your SBI KYC has expired. Click http://sbi-kyc-verify.xyz to update immediately.",scam,kyc_phishing
+"Electricity power will be disconnected tonight at 9 PM. Call EB officer right now to avoid disconnection.",scam,utility_scam
+"Download AnyDesk app and share the 6 digit OTP with customer care to cancel your pending transaction.",scam,remote_access
+"Congratulations you won lottery cashback Rs 25000. Approve the UPI collect request to claim prize.",scam,refund_deception
+"URGENT PAN card link expired. Account suspended within 2 hours. Verify at bit.ly/pan-fix now.",scam,kyc_phishing
+"Share your OTP and MPIN to reverse unauthorized UPI debit immediately.",scam,credential_theft
+"Part time job earn Rs 5000 daily. Pay Rs 500 registration fee as security deposit on Telegram.",scam,payment_deception
+"Reminder: College seminar on AI and Cybersecurity starts tomorrow at 10 AM in Main Auditorium.",ham,benign
+"Hi Amma, reached hostel safely. Will call you after dinner around 8 PM.",ham,benign
+"Your library book Machine Learning Basics is due for return next Monday.",ham,benign
+"Team meeting moved to Conference Room B at 3 PM today. Please bring your project slides.",ham,benign
+"Thank you for shopping at Fresh Mart. Your printed receipt number is 4521.",ham,benign
+"Exam timetable for Semester 6 has been posted on the official department notice board.",ham,benign
+"Happy birthday! Wishing you good health and happiness this year.",ham,benign
+"Lab submission deadline is Friday 5 PM. Upload your PDF report to the campus portal.",ham,benign

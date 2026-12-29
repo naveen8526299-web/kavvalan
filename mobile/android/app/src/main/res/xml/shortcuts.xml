@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="check_payment"
+        android:enabled="true"
+        android:shortcutShortLabel="Check Payment"
+        android:shortcutLongLabel="Check Payment with KAAVAL">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="kaaval://check"
+            android:targetPackage="app.kaaval.quickshield"
+            android:targetClass="app.kaaval.quickshield.MainActivity" />
+    </shortcut>
+</shortcuts>
